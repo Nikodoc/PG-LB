@@ -1,9 +1,7 @@
-# PG-LB: DPU-Accelerated Predictive-Gated Load Balancing (Code & Data Archive)
+# PG-LB: DPU-Accelerated Predictive-Gated Load Balancing
 
 Complete simulation code, trained model artifacts, calibration parameters, and experiment datasets for the paper:
-**"A Traffic Load Balancing and Scheduling Method for Distributed Service Clusters Based on DPU Acceleration and Predictive Gating"** (*基于DPU加速和预测门控的分布式服务集群流量均衡调度方法*).
-
-All paths and filenames in this repository are ASCII-only and contain **only source code and structured data** (no manuscript documents or rendered figures).
+**"A Traffic Load Balancing and Scheduling Method for Distributed Service Clusters Based on DPU Acceleration and Predictive Gating"** (基于DPU加速和预测门控的分布式服务集群流量均衡调度方法).
 
 ---
 
