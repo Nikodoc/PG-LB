@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "burst_1.45",
+  "policy": "P2C-DPU",
+  "seed": 30002,
+  "tape_sha256": "1c5cc586be2e35326aee0a2a0fde509dd430fbc9b730b2cd05c0c48c8fd51f61"
+}

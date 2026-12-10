@@ -1,0 +1,6 @@
+provisional {'4:fresh': {'n': 14, 'delta': 0.9753240571759344, 'risk': 0.0}, '4:stale': {'n': 14, 'delta': 0.9753240571759344, 'risk': 0.0}, '4:old': {'n': 14, 'delta': 0.9753240571759344, 'risk': 0.0}}
+distill 23002 samples 160 accepted 21
+distill 23003 samples 320 accepted 25
+distill 23004 samples 480 accepted 48
+distill 23005 samples 640 accepted 49
+frozen 640 10.18111991561817 elapsed 37.148561375

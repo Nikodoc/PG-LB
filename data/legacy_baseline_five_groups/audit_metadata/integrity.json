@@ -1,0 +1,7 @@
+{
+  "simulation_runs": 450,
+  "audit_seed_groups": 144,
+  "capacity_violations": 0,
+  "max_hops": 1,
+  "unresolved_critical": 0
+}

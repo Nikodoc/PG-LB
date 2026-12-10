@@ -1,0 +1,7 @@
+{
+  "group": "07_gate_closed_loop",
+  "case": "delay_20",
+  "policy": "UCF-MAS",
+  "seed": 28001,
+  "tape_sha256": "3e8e6424434f8698302a23ed4972958b6494192f74c44938bf131c7831bce771"
+}

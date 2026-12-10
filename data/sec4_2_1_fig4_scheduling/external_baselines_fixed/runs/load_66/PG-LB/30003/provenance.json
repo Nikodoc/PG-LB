@@ -1,0 +1,7 @@
+{
+  "group": "external_baselines",
+  "case": "load_66",
+  "policy": "PG-LB",
+  "seed": 30003,
+  "tape_sha256": "5a6745db8deae9f9306812b5fbd47ac31faccb962d1bb5803973628bd86fc2e4"
+}

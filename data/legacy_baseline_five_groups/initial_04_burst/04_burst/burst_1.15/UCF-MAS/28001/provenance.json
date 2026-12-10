@@ -1,0 +1,7 @@
+{
+  "group": "04_burst",
+  "case": "burst_1.15",
+  "policy": "UCF-MAS",
+  "seed": 28001,
+  "tape_sha256": "5c3384979dc2d51f28fa7b644e01864c90e8bb904c18d8699063751b18627a77"
+}

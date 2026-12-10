@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "load_72",
+  "policy": "Greedy",
+  "seed": 30000,
+  "tape_sha256": "d0bb4b75600fcf6bb8fb89f9472dc64e6e5d3ac206416c6278e046594b3ba13a"
+}

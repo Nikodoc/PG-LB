@@ -1,0 +1,13 @@
+{
+  "group": "06_architecture",
+  "case": "nodes_16",
+  "policy": "Central-Fresh",
+  "seed": 28005,
+  "tape_sha256": "ae2e016445213693b59aa46c76dbdab44edc29c6ffbc0acb0a01229170e8bd4c",
+  "architecture_controls": {
+    "central_collection_and_dissemination_ms": 0.4,
+    "distributed_plan_exchange_ms": 0.2,
+    "comparison_ms": 0.025,
+    "activation_budget_ms": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "load_60",
+  "policy": "Local",
+  "seed": 28000,
+  "tape_sha256": "097b56e0f460cbb1ae97431624023dd01f7701e9a348a5dd1ecd8976a886c924"
+}

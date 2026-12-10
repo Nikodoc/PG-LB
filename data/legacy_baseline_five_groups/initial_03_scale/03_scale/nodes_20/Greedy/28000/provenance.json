@@ -1,0 +1,7 @@
+{
+  "group": "03_scale",
+  "case": "nodes_20",
+  "policy": "Greedy",
+  "seed": 28000,
+  "tape_sha256": "ea98bb31517390ea860b0a385b27fb79f437278da9072ead675954419d8b633c"
+}

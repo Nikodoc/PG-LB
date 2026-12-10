@@ -1,0 +1,50 @@
+[
+  {
+    "group": "05_uncertainty",
+    "case": "delay_100",
+    "policy": "full",
+    "seed": 28007,
+    "burst": 2.0,
+    "candidates": 24,
+    "states": 7,
+    "eligible": 2,
+    "harmful": 1,
+    "beneficial": 15,
+    "missed_beneficial": 14,
+    "net_gain": -0.02614244664300802,
+    "harmful_rate_all": 0.041666666666666664,
+    "harmful_rate_eligible": 0.5
+  },
+  {
+    "group": "05_uncertainty",
+    "case": "delay_100",
+    "policy": "no_uncertainty",
+    "seed": 28007,
+    "burst": 2.0,
+    "candidates": 24,
+    "states": 7,
+    "eligible": 7,
+    "harmful": 3,
+    "beneficial": 15,
+    "missed_beneficial": 11,
+    "net_gain": 0.024791331844710385,
+    "harmful_rate_all": 0.125,
+    "harmful_rate_eligible": 0.42857142857142855
+  },
+  {
+    "group": "05_uncertainty",
+    "case": "delay_100",
+    "policy": "no_gate",
+    "seed": 28007,
+    "burst": 2.0,
+    "candidates": 24,
+    "states": 7,
+    "eligible": 8,
+    "harmful": 3,
+    "beneficial": 15,
+    "missed_beneficial": 10,
+    "net_gain": 0.4383685054929076,
+    "harmful_rate_all": 0.125,
+    "harmful_rate_eligible": 0.375
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "experiments/complete_external_baselines.py": "9d64ae5b9cbbb0f07873ce9d68b4a4153f5eb86d0a80b056005f92ab4839aca5",
+  "experiments/external_baselines.py": "7adc5a0fb323d42a937f3719aeafa72900932fe1eba9e480ecf4bc54037b8e21",
+  "results/revision_external_control_fixed_20261126/morpheus_ridge.json": "4c2e9c6f2a6ee91bd9b1cf6bb455d75c81d58d4ff7b186d662255bda651b8047",
+  "results/revision_external_control_fixed_20261126/design.json": "66689669b60ace9b4305a2135f78b66eabe3aa4403846ee9657bc49309e8637d",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/calibration_alpha30_control/calibration.json": "69eb55a44aac9798501c6e3bfdaf2817c8af2ddff3a06e9ea70a64b06481bf3c",
+  "results/revision_reviewer3_20261118/mechanism/metrics_by_seed.csv": "524a2bfcf33b0c0e5bff540c0737a8cd1ed065ae29cf73b568601574427936f9",
+  "results/revision_reviewer1_20261117/timing_near_default/path_sensitivity_summary.csv": "14c23f361684625126d44f94994666d3d6e17a61ec0ec00e9af8bbea07968884",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/distillation.json": "16481b2740449f0a08cf863a39b04da8a0117b334cca93e445da0412f53293be",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/gru_0.npz": "59c9f3ed47008c1c2d61220a7c1d899fe9b3bf3365cf7b08cc00722ccb90d035",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/gru_1.npz": "2b520a69e718131ddc348d9f37cf627c7f8fdee697f6255c27236257a1b776c7",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/gru_2.npz": "031b6221f615df3a4dceb7ce04dc2992ded99bd4a35bebab1ce7ac7092739f6e",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/provisional_candidates.json": "0007326ad3e43cb68251334d13cd71bc87322cc03ef1699d6e92368965c8588a",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/provisional_gate.json": "3ece7e90ebb70e49baa1248ca1a60a148112c96d0846fdc92d6bcc214b566254",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/rollout_policy.npz": "d7947a4e04452c62548f8f650173a10a914a9c80254e3eb93f8f1bb6b3439b1b",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/support.npz": "cdc06308680db94fe0300e9ed0353554871c7065063b0465c0ba76ac8d50ddd7",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/training_history.json": "ffbf0bba3bc94a8521d353f46705aba6b4ca44baccab90e8c6576b22268e8360",
+  "release_bundle/UCF-MAS_完整方案仿真_五组实验/artifacts/model_release/training_manifest.json": "a2d7dc61f2f45f7d115d0ecf7f645bf6b1b274e574dd85c61116b59d06a4f830"
+}

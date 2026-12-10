@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "delay_20",
+  "policy": "CF-mean-DPU",
+  "seed": 30003,
+  "tape_sha256": "910cd6d6e66261427a3814062dfe41bccb5936f8ac13ae4e2e4a9326e36d621d"
+}

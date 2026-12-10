@@ -1,0 +1,13 @@
+{
+  "group": "06_architecture",
+  "case": "nodes_24",
+  "policy": "Distributed-PG-LB",
+  "seed": 28005,
+  "tape_sha256": "9dc64b650d1f85829c915b6fa64c410367ba694081cbab6099a39c70240110b2",
+  "architecture_controls": {
+    "central_collection_and_dissemination_ms": 0.4,
+    "distributed_plan_exchange_ms": 0.2,
+    "comparison_ms": 0.025,
+    "activation_budget_ms": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "burst_1.45",
+  "policy": "Local",
+  "seed": 30005,
+  "tape_sha256": "27702004852d0095fccb91c4a70341a5a6fea4c808920683a7e9ae18913fb5ed"
+}

@@ -1,0 +1,61 @@
+{
+  "status": "VERIFIED",
+  "checks": [
+    {
+      "policy": "Greedy",
+      "file": "metrics.json",
+      "original_sha256": "e64bdf04d41acac14b5947d8e174d04914e560f27d49adc7ddde93a033d2b1d0",
+      "replay_sha256": "e64bdf04d41acac14b5947d8e174d04914e560f27d49adc7ddde93a033d2b1d0",
+      "identical": true
+    },
+    {
+      "policy": "Greedy",
+      "file": "requests.csv",
+      "original_sha256": "b423c44e29bdecea9dd23dbf64d5db9d74275e5c8c2129df5f652e3063b7379d",
+      "replay_sha256": "b423c44e29bdecea9dd23dbf64d5db9d74275e5c8c2129df5f652e3063b7379d",
+      "identical": true
+    },
+    {
+      "policy": "Greedy",
+      "file": "timeseries.csv",
+      "original_sha256": "cc3d25f772d3dd07561b12fe1fa3bcdec65ab398850b33f8a0fba7fd034f8060",
+      "replay_sha256": "cc3d25f772d3dd07561b12fe1fa3bcdec65ab398850b33f8a0fba7fd034f8060",
+      "identical": true
+    },
+    {
+      "policy": "UCF-MAS",
+      "file": "metrics.json",
+      "original_sha256": "4045d15ff52d19da4c1a37e72d87abd6c2732cb16a45c999d464ac355606c80c",
+      "replay_sha256": "4045d15ff52d19da4c1a37e72d87abd6c2732cb16a45c999d464ac355606c80c",
+      "identical": true
+    },
+    {
+      "policy": "UCF-MAS",
+      "file": "requests.csv",
+      "original_sha256": "df8be9e20274a547dc53ece7b756344b4e986e813c062508b4811c1e940ee755",
+      "replay_sha256": "df8be9e20274a547dc53ece7b756344b4e986e813c062508b4811c1e940ee755",
+      "identical": true
+    },
+    {
+      "policy": "UCF-MAS",
+      "file": "timeseries.csv",
+      "original_sha256": "fe0df3ef58d1809c45904a0f6535920c5166db765d55393d8d73c712806e4e47",
+      "replay_sha256": "fe0df3ef58d1809c45904a0f6535920c5166db765d55393d8d73c712806e4e47",
+      "identical": true
+    },
+    {
+      "policy": "UCF-MAS",
+      "file": "decisions.csv",
+      "original_sha256": "3f07ac5e0a912720d3a965bc8c3c02386e4e137ecc4787c796948359eee60bd1",
+      "replay_sha256": "3f07ac5e0a912720d3a965bc8c3c02386e4e137ecc4787c796948359eee60bd1",
+      "identical": true
+    },
+    {
+      "policy": "UCF-MAS",
+      "file": "compiled_tables.csv",
+      "original_sha256": "812194e3b910ccd6a3761c630c0057e3b160a9f87fe04413d1fd4af7ae975a4d",
+      "replay_sha256": "812194e3b910ccd6a3761c630c0057e3b160a9f87fe04413d1fd4af7ae975a4d",
+      "identical": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "group": "03_scale",
+  "case": "nodes_16",
+  "policy": "UCF-MAS",
+  "seed": 28004,
+  "tape_sha256": "36e28aae2f1d0f2ec75521d43af30eacf20bd3e6df7fd95576a5df2b0be306b5"
+}

@@ -1,0 +1,7 @@
+{
+  "group": "04_burst",
+  "case": "burst_1.60",
+  "policy": "P2C-DPU",
+  "seed": 28001,
+  "tape_sha256": "0e4d4745ac83bf1c6521111c1dcd52a71f15551bfdae8e355c8dc24f873ce8d5"
+}

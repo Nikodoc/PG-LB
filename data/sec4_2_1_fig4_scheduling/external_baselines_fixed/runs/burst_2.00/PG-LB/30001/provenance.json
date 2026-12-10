@@ -1,0 +1,7 @@
+{
+  "group": "external_baselines",
+  "case": "burst_2.00",
+  "policy": "PG-LB",
+  "seed": 30001,
+  "tape_sha256": "930ec8bffc92e03a916bb45b3530149ec7fcd060747df99329469745e475cc58"
+}

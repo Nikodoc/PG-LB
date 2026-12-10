@@ -1,0 +1,11 @@
+{
+  "checked_runs": 144,
+  "paired_groups": 16,
+  "same_config_and_tape": true,
+  "all_dpu": true,
+  "no_capacity_violations": true,
+  "no_unresolved_critical": true,
+  "max_hops": 1,
+  "external_control_rows_checked": 18432,
+  "analysis_sha256": "493a7077d13e93010bc5115e31996dbca60ed68273c98e5eccfba043a35e7df7"
+}

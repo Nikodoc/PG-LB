@@ -1,0 +1,7 @@
+{
+  "group": "04_burst",
+  "case": "burst_1.00",
+  "policy": "P2C",
+  "seed": 28001,
+  "tape_sha256": "b01fc76ccc25b99ce58d27afb3d42bb8947d5af69060fbcb4b047629b0adc0e1"
+}

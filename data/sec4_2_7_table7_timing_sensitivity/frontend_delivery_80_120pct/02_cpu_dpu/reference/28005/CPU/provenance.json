@@ -1,0 +1,8 @@
+{
+  "group": "02_cpu_dpu",
+  "case": "reference",
+  "policy": "CPU",
+  "driver": "DPU",
+  "seed": 28005,
+  "tape_sha256": "bb9749ca7aaec527ff569489b795b6af7e1eb12483b7c245441045bc0a9b1eab"
+}

@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "burst_1.75",
+  "policy": "Greedy-DPU",
+  "seed": 30001,
+  "tape_sha256": "b6ceb7fb30b39a2bb6d874c1b8d590b7a4408d6d49c2e8b9f9ba445164f583ae"
+}

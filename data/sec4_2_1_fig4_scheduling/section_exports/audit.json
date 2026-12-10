@@ -1,0 +1,62 @@
+{
+  "sections": [
+    {
+      "section": "4.2.1",
+      "scenarios": [
+        "load_60",
+        "load_66",
+        "load_72",
+        "load_78",
+        "load_84",
+        "load_88"
+      ],
+      "methods": 8,
+      "runs": 288,
+      "external_control_rows_checked": 13824
+    },
+    {
+      "section": "4.2.2",
+      "scenarios": [
+        "load_60",
+        "load_66",
+        "load_72",
+        "load_78",
+        "load_84",
+        "load_88"
+      ],
+      "methods": 8,
+      "runs": 288,
+      "external_control_rows_checked": 13824
+    },
+    {
+      "section": "4.2.5",
+      "scenarios": [
+        "burst_1.00",
+        "burst_1.15",
+        "burst_1.30",
+        "burst_1.45",
+        "burst_1.60",
+        "burst_1.75"
+      ],
+      "methods": 8,
+      "runs": 288,
+      "external_control_rows_checked": 13824
+    },
+    {
+      "section": "4.2.7",
+      "scenarios": [
+        "program_028ms",
+        "load_88",
+        "program_036ms"
+      ],
+      "methods": 5,
+      "runs": 90,
+      "external_control_rows_checked": 6912
+    }
+  ],
+  "new_run_rows": 72,
+  "same_generated_trace_checked": true,
+  "external_activation_formula_checked": true,
+  "frozen_release_inputs_verified": 42,
+  "internal_controls_source": "results/revision_reviewer3_20261118/mechanism/metrics_by_seed.csv"
+}

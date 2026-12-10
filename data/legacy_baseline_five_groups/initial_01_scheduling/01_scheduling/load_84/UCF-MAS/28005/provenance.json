@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "load_84",
+  "policy": "UCF-MAS",
+  "seed": 28005,
+  "tape_sha256": "95b81f0307d645466f1ef6e8e155f81a3f62b96b0bed4b3bb3c9d98cac109f4f"
+}

@@ -1,0 +1,7 @@
+{
+  "group": "03_scale",
+  "case": "nodes_24",
+  "policy": "P2C",
+  "seed": 28003,
+  "tape_sha256": "550e8e4d0977412309a5ab968060c78f66f469558efae0f9aaf58a2153c4226e"
+}

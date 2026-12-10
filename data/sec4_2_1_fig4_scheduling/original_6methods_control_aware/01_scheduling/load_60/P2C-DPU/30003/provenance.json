@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "load_60",
+  "policy": "P2C-DPU",
+  "seed": 30003,
+  "tape_sha256": "8708efd804955bfb858106ca20678556aa34c660b71291f56c757aacbeb5dff1"
+}

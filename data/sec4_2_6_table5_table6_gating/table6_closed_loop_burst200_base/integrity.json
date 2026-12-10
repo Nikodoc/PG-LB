@@ -1,0 +1,8 @@
+{
+  "simulation_runs": 36,
+  "paired_groups": 12,
+  "same_tape": true,
+  "path": "DPU",
+  "unresolved_critical": 0,
+  "capacity_violations": 0
+}

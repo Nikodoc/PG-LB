@@ -1,0 +1,1382 @@
+[
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 16.531708544013235,
+    "ci_low": 13.338356021967051,
+    "ci_high": 19.463145751141855,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": -0.007424782844042799,
+    "ci_low": -0.053170041491452325,
+    "ci_high": 0.031581476210614946,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.0011175681716584713,
+    "ci_low": 0.0,
+    "ci_high": 0.003352704514975413,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 78.98989264778233,
+    "ci_low": 72.72956244493389,
+    "ci_high": 84.95045289114567,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 0.5001175594552045,
+    "ci_low": 0.4507331650394948,
+    "ci_high": 0.5506666327598503,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.22421973193965197,
+    "ci_low": 0.18848745930973163,
+    "ci_high": 0.25985614396889334,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 14.387839531608732,
+    "ci_low": 11.145952670714927,
+    "ci_high": 18.035635545439465,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": -0.04304972835935791,
+    "ci_low": -0.08420307867564067,
+    "ci_high": -0.0003273264889580574,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_60",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 30.85137001759792,
+    "ci_low": 28.581185062155075,
+    "ci_high": 33.33135712282876,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": -0.02331029509081232,
+    "ci_low": -0.05094955617255111,
+    "ci_high": 0.005002578320797276,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.04690248155754961,
+    "ci_low": 0.02857329087316708,
+    "ci_high": 0.0646178505543167,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 88.64746913816951,
+    "ci_low": 82.8452202789867,
+    "ci_high": 93.09962870097125,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 0.5720183393381912,
+    "ci_low": 0.5099202470249872,
+    "ci_high": 0.6174527238910353,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.27819267195156394,
+    "ci_low": 0.2641894454416722,
+    "ci_high": 0.29415163024421415,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 29.89259696745583,
+    "ci_low": 25.769181728304705,
+    "ci_high": 33.48967681744218,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": -0.021824146366234237,
+    "ci_low": -0.0757260883459514,
+    "ci_high": 0.028803383274925338,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_66",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.03832246867844688,
+    "ci_low": 0.021002589447441895,
+    "ci_high": 0.056387347825311074,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 56.45346118807083,
+    "ci_low": 49.26617910893421,
+    "ci_high": 64.31884312714575,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 0.2412008933061276,
+    "ci_low": 0.11570102969690839,
+    "ci_high": 0.361835503381473,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.09881532968931238,
+    "ci_low": 0.08271820824145855,
+    "ci_high": 0.11665800704522732,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 94.40950811088021,
+    "ci_low": 89.55316847700526,
+    "ci_high": 99.46774327754325,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 0.8169163685779625,
+    "ci_low": 0.7354653259996103,
+    "ci_high": 0.906957055354622,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.316533551449616,
+    "ci_low": 0.30260651334498967,
+    "ci_high": 0.33463866527394454,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 57.05386662183349,
+    "ci_low": 50.39498973614577,
+    "ci_high": 64.08797383396785,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 0.24332745038987577,
+    "ci_low": 0.14189092742981366,
+    "ci_high": 0.3401099835847946,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_72",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.13182168085655166,
+    "ci_low": 0.10589823401366079,
+    "ci_high": 0.1560990208968169,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 93.64006864202139,
+    "ci_low": 88.36855480951566,
+    "ci_high": 98.82121122296901,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 0.7899678565625253,
+    "ci_low": 0.7243411313190048,
+    "ci_high": 0.8780943083905436,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.1941640067379474,
+    "ci_low": 0.18645706154979713,
+    "ci_high": 0.2037112027666114,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 97.87636816267559,
+    "ci_low": 91.787956368623,
+    "ci_high": 104.98005567491002,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.0648007885174673,
+    "ci_low": 1.0073485017869401,
+    "ci_high": 1.123571913565342,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.3299208227858163,
+    "ci_low": 0.3201585109557114,
+    "ci_high": 0.3379049612814406,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 87.96738593464403,
+    "ci_low": 82.20727126630163,
+    "ci_high": 93.7118635923453,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 0.7354589345725567,
+    "ci_low": 0.6674785176339362,
+    "ci_high": 0.8383689580521652,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_78",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.20567855315646033,
+    "ci_low": 0.19270001465733655,
+    "ci_high": 0.2191235747735937,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 114.62560148517132,
+    "ci_low": 110.94302705473268,
+    "ci_high": 117.06645296816966,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.3350039474113842,
+    "ci_low": 1.26856057683872,
+    "ci_high": 1.3906580686220291,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.27624573480370057,
+    "ci_low": 0.2616598042150211,
+    "ci_high": 0.2930782777888326,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 101.06628418722734,
+    "ci_low": 97.87455206454186,
+    "ci_high": 104.50727647554362,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.3487256577487479,
+    "ci_low": 1.2670804969680842,
+    "ci_high": 1.4145991178075714,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.3652270262604429,
+    "ci_low": 0.35448655675014223,
+    "ci_high": 0.37534319975362745,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 113.62617146027907,
+    "ci_low": 108.46494223134533,
+    "ci_high": 118.22131243372225,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.339950730174954,
+    "ci_low": 1.2757583856373842,
+    "ci_high": 1.3814227883758843,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_84",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.2974427196736313,
+    "ci_low": 0.2777183608258051,
+    "ci_high": 0.3180443605099801,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 128.5364406695948,
+    "ci_low": 123.05230515138014,
+    "ci_high": 133.77240131793027,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.524503975173077,
+    "ci_low": 1.3640965507765603,
+    "ci_high": 1.6736911459773982,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.31853496267131853,
+    "ci_low": 0.3030240487930577,
+    "ci_high": 0.33238711444224917,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 114.505178496543,
+    "ci_low": 107.76655722256741,
+    "ci_high": 120.64334751132667,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.490749710288729,
+    "ci_low": 1.331563219027891,
+    "ci_high": 1.635641210109254,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.36797528376639305,
+    "ci_low": 0.356164142020887,
+    "ci_high": 0.3819115655307749,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 126.790124705687,
+    "ci_low": 120.66590737675044,
+    "ci_high": 133.21171444901017,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.5179911329491518,
+    "ci_low": 1.3631089441832955,
+    "ci_high": 1.664814019172503,
+    "n": 6
+  },
+  {
+    "group": "01_scheduling",
+    "case": "load_88",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.33166228587838703,
+    "ci_low": 0.31771783112186935,
+    "ci_high": 0.3517357707917521,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_8",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 128.5364406695948,
+    "ci_low": 123.05230515138014,
+    "ci_high": 133.77240131793027,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_8",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.524503975173077,
+    "ci_low": 1.3640965507765603,
+    "ci_high": 1.6736911459773982,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_8",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.31853496267131853,
+    "ci_low": 0.3030240487930577,
+    "ci_high": 0.33238711444224917,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_8",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 126.790124705687,
+    "ci_low": 120.66590737675044,
+    "ci_high": 133.21171444901017,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_8",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.5179911329491518,
+    "ci_low": 1.3631089441832955,
+    "ci_high": 1.664814019172503,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_8",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.33166228587838703,
+    "ci_low": 0.31771783112186935,
+    "ci_high": 0.3517357707917521,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_12",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 127.55681483212304,
+    "ci_low": 123.20241653978697,
+    "ci_high": 132.46038102267974,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_12",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 2.482241598298574,
+    "ci_low": 2.373813500012969,
+    "ci_high": 2.5836686825478563,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_12",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.24998069888677832,
+    "ci_low": 0.24301213323317078,
+    "ci_high": 0.25596962339173523,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_12",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 122.99403898651786,
+    "ci_low": 118.71887890094963,
+    "ci_high": 127.95345486961088,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_12",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 2.4386445231936533,
+    "ci_low": 2.3310970504453112,
+    "ci_high": 2.5397965203444195,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_12",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.2576003152225009,
+    "ci_low": 0.2500936272995145,
+    "ci_high": 0.26490579068275283,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_16",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 124.49426096988157,
+    "ci_low": 120.04325893917017,
+    "ci_high": 128.56859862403243,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_16",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 3.242030964012148,
+    "ci_low": 3.1483462596325804,
+    "ci_high": 3.3030263791550105,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_16",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.18646001398119105,
+    "ci_low": 0.17750938738671465,
+    "ci_high": 0.19540040425154084,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_16",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 120.89746096558083,
+    "ci_low": 115.41750186288566,
+    "ci_high": 126.7369515927184,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_16",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 3.20131060944478,
+    "ci_low": 3.1079778011123573,
+    "ci_high": 3.266245169845402,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_16",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.19029090836944354,
+    "ci_low": 0.17836305154204657,
+    "ci_high": 0.20286541465080898,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_20",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 134.86999440041834,
+    "ci_low": 129.42750794170112,
+    "ci_high": 141.50833955295585,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_20",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 4.349189736844447,
+    "ci_low": 4.226520168912738,
+    "ci_high": 4.495928974735875,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_20",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.15786295901584815,
+    "ci_low": 0.1517804202389487,
+    "ci_high": 0.16397755524133764,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_20",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 131.95161016357915,
+    "ci_low": 124.96811270637814,
+    "ci_high": 140.04766734383864,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_20",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 4.321177097624701,
+    "ci_low": 4.181524248183398,
+    "ci_high": 4.477069962069385,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_20",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.16152750010778738,
+    "ci_low": 0.1559446767003341,
+    "ci_high": 0.16675094919229755,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_24",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 140.56755229933674,
+    "ci_low": 136.35381431200116,
+    "ci_high": 144.7415266418818,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_24",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 5.285458504421879,
+    "ci_low": 5.2119066220896615,
+    "ci_high": 5.3600963176575,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_24",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.13478219286285872,
+    "ci_low": 0.13013112338971686,
+    "ci_high": 0.13994813424755534,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_24",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 139.06245936652442,
+    "ci_low": 134.28214741728232,
+    "ci_high": 143.58606166139305,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_24",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 5.264398592821276,
+    "ci_low": 5.187269108973685,
+    "ci_high": 5.33657940939725,
+    "n": 6
+  },
+  {
+    "group": "03_scale",
+    "case": "nodes_24",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.13939738666077314,
+    "ci_low": 0.13445970872680785,
+    "ci_high": 0.1445886823309118,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 114.62560148517132,
+    "ci_low": 110.94302705473268,
+    "ci_high": 117.06645296816966,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.3350039474113842,
+    "ci_low": 1.26856057683872,
+    "ci_high": 1.3906580686220291,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.27624573480370057,
+    "ci_low": 0.2616598042150211,
+    "ci_high": 0.2930782777888326,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 101.06628418722734,
+    "ci_low": 97.87455206454186,
+    "ci_high": 104.50727647554362,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.3487256577487479,
+    "ci_low": 1.2670804969680842,
+    "ci_high": 1.4145991178075714,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.3652270262604429,
+    "ci_low": 0.35448655675014223,
+    "ci_high": 0.37534319975362745,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 113.62617146027907,
+    "ci_low": 108.46494223134533,
+    "ci_high": 118.22131243372225,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.339950730174954,
+    "ci_low": 1.2757583856373842,
+    "ci_high": 1.3814227883758843,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.00",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.2974427196736313,
+    "ci_low": 0.2777183608258051,
+    "ci_high": 0.3180443605099801,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 126.35019191591259,
+    "ci_low": 122.8962450608769,
+    "ci_high": 129.51955136236538,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.4883001674233232,
+    "ci_low": 1.4221565634056692,
+    "ci_high": 1.5558688234393596,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.30214274967474747,
+    "ci_low": 0.2845298693588704,
+    "ci_high": 0.31841374707041653,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 109.95591303194637,
+    "ci_low": 106.03831199614984,
+    "ci_high": 113.59991653689072,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.4584349624149964,
+    "ci_low": 1.3944562059138443,
+    "ci_high": 1.5253655219552902,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.35967843605339705,
+    "ci_low": 0.3429501216891646,
+    "ci_high": 0.3757850259360327,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 120.98492376427419,
+    "ci_low": 116.8559886832761,
+    "ci_high": 124.88168649510784,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.468928032082873,
+    "ci_low": 1.401043713982731,
+    "ci_high": 1.5393452165038344,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.15",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.30897059905663005,
+    "ci_low": 0.28959761463921374,
+    "ci_high": 0.32663457329907025,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 126.01232627581567,
+    "ci_low": 119.39630988728396,
+    "ci_high": 131.66547924093487,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.6579511828203,
+    "ci_low": 1.5341415510174992,
+    "ci_high": 1.7504833335409866,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.31744399784408556,
+    "ci_low": 0.30002384530623455,
+    "ci_high": 0.3334774327281138,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 105.54580827660732,
+    "ci_low": 96.5973051797905,
+    "ci_high": 113.04412153591636,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.576182127266244,
+    "ci_low": 1.4471511547140523,
+    "ci_high": 1.6695824528886511,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.3709630508872433,
+    "ci_low": 0.3554222053493243,
+    "ci_high": 0.3864158975656184,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 120.59119056671608,
+    "ci_low": 113.58085394117386,
+    "ci_high": 126.9965711645466,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.6135636314902466,
+    "ci_low": 1.5057746335624007,
+    "ci_high": 1.700323525096058,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.30",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.32819364526933875,
+    "ci_low": 0.30325728729004764,
+    "ci_high": 0.3567156846007744,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 134.5464408783412,
+    "ci_low": 125.9625092728391,
+    "ci_high": 143.14703271606177,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.762735832176708,
+    "ci_low": 1.7145569684948312,
+    "ci_high": 1.8281094212593216,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.3139318798089718,
+    "ci_low": 0.28978096681451276,
+    "ci_high": 0.33810571810429985,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 116.53857303839114,
+    "ci_low": 106.76708516190767,
+    "ci_high": 127.5162418368987,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.69497697956481,
+    "ci_low": 1.6399451293696268,
+    "ci_high": 1.76967117525082,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.35119324810522506,
+    "ci_low": 0.329817287008665,
+    "ci_high": 0.37239386409841807,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 128.8319174031691,
+    "ci_low": 120.54694147068913,
+    "ci_high": 137.64767183142982,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.7365800860652005,
+    "ci_low": 1.6819310009865935,
+    "ci_high": 1.8074667724326339,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.45",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.32149183286935734,
+    "ci_low": 0.29927087454754836,
+    "ci_high": 0.3465378546467068,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 139.80079832361602,
+    "ci_low": 133.00121438145604,
+    "ci_high": 146.55227674431268,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.9391598385082498,
+    "ci_low": 1.8246505227038134,
+    "ci_high": 2.0414650552637994,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.3283891354439384,
+    "ci_low": 0.31680646191261025,
+    "ci_high": 0.34012415607539553,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 125.27794606017544,
+    "ci_low": 117.84279043272046,
+    "ci_high": 132.1995302612449,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.8903821614602156,
+    "ci_low": 1.7802248880060485,
+    "ci_high": 1.991102895086606,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.3546862599865117,
+    "ci_low": 0.33796170476448656,
+    "ci_high": 0.37108301167772356,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 137.12401593617832,
+    "ci_low": 131.0307550989668,
+    "ci_high": 142.69029391853152,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.9265069662138632,
+    "ci_low": 1.8133732006250736,
+    "ci_high": 2.028961581969716,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.60",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.3407830901662218,
+    "ci_low": 0.3252155178711012,
+    "ci_high": 0.35635066246134234,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "Greedy",
+    "metric": "mean_latency_ms",
+    "improvement": 147.5098928430252,
+    "ci_low": 139.56068987438087,
+    "ci_high": 154.51940292394352,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "Greedy",
+    "metric": "throughput_work_per_ms",
+    "improvement": 2.034985331878112,
+    "ci_low": 1.937044202334124,
+    "ci_high": 2.1379443154980664,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "Greedy",
+    "metric": "critical_failure",
+    "improvement": 0.3056927871279303,
+    "ci_low": 0.29254147376974343,
+    "ci_high": 0.31794176466745017,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "Local",
+    "metric": "mean_latency_ms",
+    "improvement": 135.97647352795568,
+    "ci_low": 129.3018572184192,
+    "ci_high": 142.42801368939206,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "Local",
+    "metric": "throughput_work_per_ms",
+    "improvement": 1.9950294399452568,
+    "ci_low": 1.8954153220742052,
+    "ci_high": 2.104173391153345,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "Local",
+    "metric": "critical_failure",
+    "improvement": 0.32361895071552,
+    "ci_low": 0.30813337276914693,
+    "ci_high": 0.3392897517025513,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "P2C",
+    "metric": "mean_latency_ms",
+    "improvement": 145.1409304120148,
+    "ci_low": 137.70138932086462,
+    "ci_high": 152.10759963687008,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "P2C",
+    "metric": "throughput_work_per_ms",
+    "improvement": 2.028547705889226,
+    "ci_low": 1.9284368900073254,
+    "ci_high": 2.1364800353905116,
+    "n": 6
+  },
+  {
+    "group": "04_burst",
+    "case": "burst_1.75",
+    "baseline": "P2C",
+    "metric": "critical_failure",
+    "improvement": 0.31442987032149067,
+    "ci_low": 0.3027476344642441,
+    "ci_high": 0.32714070469145456,
+    "n": 6
+  }
+]

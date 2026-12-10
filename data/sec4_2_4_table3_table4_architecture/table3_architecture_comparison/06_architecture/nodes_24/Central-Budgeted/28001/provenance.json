@@ -1,0 +1,13 @@
+{
+  "group": "06_architecture",
+  "case": "nodes_24",
+  "policy": "Central-Budgeted",
+  "seed": 28001,
+  "tape_sha256": "ef40a5b163b40dadd12b966e8241c0f60923d843fc4a2220ad1fd7c166eb3612",
+  "architecture_controls": {
+    "central_collection_and_dissemination_ms": 0.4,
+    "distributed_plan_exchange_ms": 0.2,
+    "comparison_ms": 0.025,
+    "activation_budget_ms": 1.0
+  }
+}

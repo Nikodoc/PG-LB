@@ -1,0 +1,7 @@
+{
+  "group": "external_baselines",
+  "case": "burst_1.60",
+  "policy": "Morpheus-adapted",
+  "seed": 30005,
+  "tape_sha256": "3c8e77a84a86d2bbd0089ef58ad7815863df203aed66b3ed450617f6962802ef"
+}

@@ -1,0 +1,7 @@
+{
+  "group": "07_gate_closed_loop",
+  "case": "delay_140",
+  "policy": "No-uncertainty",
+  "seed": 28005,
+  "tape_sha256": "0561e9f9a134898585a49cd5b90d247f11c974129efb67728c918e032df6ea29"
+}

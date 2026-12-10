@@ -1,0 +1,24 @@
+{
+  "source": "artifacts/calibration_narrow/candidates.csv",
+  "candidate_count": 378,
+  "state_count": 63,
+  "alpha": 0.4,
+  "uncertainty_floor": 0.2,
+  "groups": {
+    "4:fresh": {
+      "n": 21,
+      "delta": 0.5390467219673118,
+      "risk": 0.0
+    },
+    "4:stale": {
+      "n": 21,
+      "delta": 0.31343423233129514,
+      "risk": 0.0
+    },
+    "4:old": {
+      "n": 21,
+      "delta": 0.17024612132490125,
+      "risk": 0.0
+    }
+  }
+}

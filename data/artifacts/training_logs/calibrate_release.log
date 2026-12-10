@@ -1,0 +1,10 @@
+audit (25000, 0) rows 196 elapsed 34.3
+audit (25000, 60) rows 392 elapsed 34.6
+audit (25000, 140) rows 588 elapsed 34.7
+audit (25001, 60) rows 796 elapsed 86.4
+audit (25001, 140) rows 1014 elapsed 89.4
+audit (25001, 0) rows 1278 elapsed 100.1
+audit (25002, 0) rows 1479 elapsed 126.6
+audit (25002, 60) rows 1680 elapsed 129.4
+audit (25002, 140) rows 1881 elapsed 138.5
+{'4:fresh': {'n': 21, 'delta': 4.4873133813494634, 'risk': 0.0}, '4:stale': {'n': 21, 'delta': 2.3030176035678993, 'risk': 0.0}, '4:old': {'n': 21, 'delta': 1.6000680121973818, 'risk': 0.0}}

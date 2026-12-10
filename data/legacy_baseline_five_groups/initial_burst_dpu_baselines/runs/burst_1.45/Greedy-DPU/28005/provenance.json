@@ -1,0 +1,7 @@
+{
+  "group": "04_burst",
+  "case": "burst_1.45",
+  "policy": "Greedy-DPU",
+  "seed": 28005,
+  "tape_sha256": "b5dd7e6376bcfe8b97155a92d298ae7c9878eb262a78629359b82dddec978da9"
+}

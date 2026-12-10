@@ -1,0 +1,1082 @@
+[
+  {
+    "seed": 28000,
+    "path": "CPU",
+    "tape_sha256": "7d93c6bb9cf0c95174b749b43efa477b10029520e719aeb8d2f467213f7ea650",
+    "util_front_percent": 30.115780819080783,
+    "util_delivery_percent": 6.235937499998734,
+    "util_service_percent": 63.57027245370137,
+    "util_total_percent": 99.92199077278089,
+    "queue_L": 26.9487152306217,
+    "queue_T": 129.58323926551492,
+    "completed_L": 3720,
+    "service_wait_L_ms": 62.51407138920313,
+    "completed_T": 4253,
+    "service_wait_T_ms": 343.4565347478427,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 25.844947038591812,
+        "util_delivery_percent": 5.181249999998712,
+        "util_service_percent": 68.97380296140948,
+        "util_total_percent": 100.0,
+        "queue_L": 78.9998904251953,
+        "queue_T": 237.49370142819276
+      },
+      {
+        "node": 1,
+        "util_front_percent": 37.75913566340124,
+        "util_delivery_percent": 6.84374999999862,
+        "util_service_percent": 55.39711433660013,
+        "util_total_percent": 100.0,
+        "queue_L": 80.25741774703405,
+        "queue_T": 207.47824360184194
+      },
+      {
+        "node": 2,
+        "util_front_percent": 39.49999999999941,
+        "util_delivery_percent": 6.499999999999614,
+        "util_service_percent": 54.00000000000098,
+        "util_total_percent": 100.0,
+        "queue_L": 36.70877448085282,
+        "queue_T": 159.06163941251864
+      },
+      {
+        "node": 3,
+        "util_front_percent": 39.69317418953028,
+        "util_delivery_percent": 6.431249999998316,
+        "util_service_percent": 53.8755758104714,
+        "util_total_percent": 100.0,
+        "queue_L": 16.553114006615413,
+        "queue_T": 119.85302477422233
+      },
+      {
+        "node": 4,
+        "util_front_percent": 24.848854270105,
+        "util_delivery_percent": 6.212499999998706,
+        "util_service_percent": 68.93864572989631,
+        "util_total_percent": 100.0,
+        "queue_L": 1.8830129082649176,
+        "queue_T": 65.74342389907868
+      },
+      {
+        "node": 5,
+        "util_front_percent": 23.074999999999413,
+        "util_delivery_percent": 6.2187499999988605,
+        "util_service_percent": 70.3312602824057,
+        "util_total_percent": 99.62501028240396,
+        "queue_L": 0.4802529913869028,
+        "queue_T": 51.845368008200694
+      },
+      {
+        "node": 6,
+        "util_front_percent": 25.474999999999262,
+        "util_delivery_percent": 5.937499999998437,
+        "util_service_percent": 68.5875000000023,
+        "util_total_percent": 100.0,
+        "queue_L": 0.3930559231426921,
+        "queue_T": 72.14499936718661
+      },
+      {
+        "node": 7,
+        "util_front_percent": 24.73013539101983,
+        "util_delivery_percent": 6.562499999998602,
+        "util_service_percent": 68.45828050882467,
+        "util_total_percent": 99.7509158998431,
+        "queue_L": 0.314203362481499,
+        "queue_T": 123.04551363287776
+      }
+    ],
+    "mean_latency_ms": 215.0006874588274
+  },
+  {
+    "seed": 28000,
+    "path": "DPU",
+    "tape_sha256": "7d93c6bb9cf0c95174b749b43efa477b10029520e719aeb8d2f467213f7ea650",
+    "util_front_percent": 0.0,
+    "util_delivery_percent": 1.62966796875189,
+    "util_service_percent": 85.57103440919083,
+    "util_total_percent": 87.20070237794272,
+    "queue_L": 3.054262527972294,
+    "queue_T": 63.31108138905017,
+    "completed_L": 4285,
+    "service_wait_L_ms": 5.378673969367484,
+    "completed_T": 4983,
+    "service_wait_T_ms": 135.4881359482945,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3204687500013312,
+        "util_service_percent": 93.80562967509141,
+        "util_total_percent": 95.12609842509275,
+        "queue_L": 18.887162673527975,
+        "queue_T": 128.31644120250184
+      },
+      {
+        "node": 1,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.003906250001939,
+        "util_service_percent": 95.81632587524136,
+        "util_total_percent": 97.82023212524331,
+        "queue_L": 3.8562114038937265,
+        "queue_T": 158.20101694967005
+      },
+      {
+        "node": 2,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.029218750002628,
+        "util_service_percent": 87.77923176148485,
+        "util_total_percent": 89.80845051148748,
+        "queue_L": 0.854862101170261,
+        "queue_T": 134.71330390456535
+      },
+      {
+        "node": 3,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0756250000026544,
+        "util_service_percent": 89.71258282913045,
+        "util_total_percent": 91.78820782913309,
+        "queue_L": 0.3893378520289466,
+        "queue_T": 54.535244839026404
+      },
+      {
+        "node": 4,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3964062500016095,
+        "util_service_percent": 74.55067400354736,
+        "util_total_percent": 75.94708025354898,
+        "queue_L": 0.22506566738839387,
+        "queue_T": 1.0736124315499462
+      },
+      {
+        "node": 5,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3978125000015673,
+        "util_service_percent": 72.92564533755005,
+        "util_total_percent": 74.32345783755162,
+        "queue_L": 0.0863494027912953,
+        "queue_T": 1.7696489858116622
+      },
+      {
+        "node": 6,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3373437500016427,
+        "util_service_percent": 75.56998178112016,
+        "util_total_percent": 76.90732553112181,
+        "queue_L": 0.07221161879112543,
+        "queue_T": 4.036626050197201
+      },
+      {
+        "node": 7,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.476562500001748,
+        "util_service_percent": 94.40820401036095,
+        "util_total_percent": 95.88476651036268,
+        "queue_L": 0.0628995041866284,
+        "queue_T": 23.842756749078923
+      }
+    ],
+    "mean_latency_ms": 76.91662642487609
+  },
+  {
+    "seed": 28001,
+    "path": "CPU",
+    "tape_sha256": "cc4c247b5f6c6bf81abc31990c3f919f6ef7ff09b0bb408ef5e84fff815184d4",
+    "util_front_percent": 28.96442197536995,
+    "util_delivery_percent": 6.131749578141941,
+    "util_service_percent": 63.24752461197622,
+    "util_total_percent": 98.3436961654881,
+    "queue_L": 30.428643732227215,
+    "queue_T": 106.7680702007747,
+    "completed_L": 3646,
+    "service_wait_L_ms": 74.35209106928383,
+    "completed_T": 4204,
+    "service_wait_T_ms": 282.13173326931405,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 26.17499999999945,
+        "util_delivery_percent": 5.29999999999887,
+        "util_service_percent": 68.52500000000168,
+        "util_total_percent": 100.0,
+        "queue_L": 125.52312806121998,
+        "queue_T": 218.1636089035892
+      },
+      {
+        "node": 1,
+        "util_front_percent": 38.77500000000077,
+        "util_delivery_percent": 6.268749999998122,
+        "util_service_percent": 54.956250000001106,
+        "util_total_percent": 100.0,
+        "queue_L": 49.95153317519335,
+        "queue_T": 232.22202103224214
+      },
+      {
+        "node": 2,
+        "util_front_percent": 37.054006810665285,
+        "util_delivery_percent": 6.834564489849183,
+        "util_service_percent": 56.008079726869326,
+        "util_total_percent": 99.89665102738378,
+        "queue_L": 42.52750886743337,
+        "queue_T": 156.96402263548043
+      },
+      {
+        "node": 3,
+        "util_front_percent": 36.957045351639245,
+        "util_delivery_percent": 6.562499999997828,
+        "util_service_percent": 56.48045464836292,
+        "util_total_percent": 100.0,
+        "queue_L": 23.48085145687285,
+        "queue_T": 103.4710947954436
+      },
+      {
+        "node": 4,
+        "util_front_percent": 22.54999999999921,
+        "util_delivery_percent": 6.16249999999841,
+        "util_service_percent": 67.60600770786202,
+        "util_total_percent": 96.31850770785964,
+        "queue_L": 0.8960793225404053,
+        "queue_T": 38.0752549682111
+      },
+      {
+        "node": 5,
+        "util_front_percent": 23.149999999999178,
+        "util_delivery_percent": 6.16249999999817,
+        "util_service_percent": 64.2020855823903,
+        "util_total_percent": 93.51458558238764,
+        "queue_L": 0.46665517885493235,
+        "queue_T": 13.737896923799733
+      },
+      {
+        "node": 6,
+        "util_front_percent": 22.699999999999587,
+        "util_delivery_percent": 5.6756821352963405,
+        "util_service_percent": 68.64414287097784,
+        "util_total_percent": 97.01982500627376,
+        "queue_L": 0.27418168907195806,
+        "queue_T": 19.706042903363205
+      },
+      {
+        "node": 7,
+        "util_front_percent": 24.354323640656876,
+        "util_delivery_percent": 6.087499999998598,
+        "util_service_percent": 69.55817635934453,
+        "util_total_percent": 100.0,
+        "queue_L": 0.3092121066308793,
+        "queue_T": 71.80461944406815
+      }
+    ],
+    "mean_latency_ms": 188.24024506949328
+  },
+  {
+    "seed": 28001,
+    "path": "DPU",
+    "tape_sha256": "cc4c247b5f6c6bf81abc31990c3f919f6ef7ff09b0bb408ef5e84fff815184d4",
+    "util_front_percent": 0.0,
+    "util_delivery_percent": 1.615429687501853,
+    "util_service_percent": 83.27878523290808,
+    "util_total_percent": 84.89421492040994,
+    "queue_L": 5.3013867764770355,
+    "queue_T": 60.8650975161951,
+    "completed_L": 4253,
+    "service_wait_L_ms": 10.630770919458136,
+    "completed_T": 4943,
+    "service_wait_T_ms": 133.8770514029287,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4189062500013971,
+        "util_service_percent": 95.17563342576611,
+        "util_total_percent": 96.59453967576752,
+        "queue_L": 30.706975222574897,
+        "queue_T": 139.01679240243317
+      },
+      {
+        "node": 1,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.00109375000165,
+        "util_service_percent": 97.99890624999834,
+        "util_total_percent": 100.0,
+        "queue_L": 10.29848464056432,
+        "queue_T": 164.9570891476981
+      },
+      {
+        "node": 2,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.092500000002828,
+        "util_service_percent": 92.25010383981031,
+        "util_total_percent": 94.34260383981315,
+        "queue_L": 0.7329771186826814,
+        "queue_T": 128.49323995881284
+      },
+      {
+        "node": 3,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.9926562500026002,
+        "util_service_percent": 84.19844031257588,
+        "util_total_percent": 86.19109656257848,
+        "queue_L": 0.2753381159274242,
+        "queue_T": 46.15870139918657
+      },
+      {
+        "node": 4,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3837500000015845,
+        "util_service_percent": 72.41631305945583,
+        "util_total_percent": 73.80006305945741,
+        "queue_L": 0.17612629985243022,
+        "queue_T": 3.4829610137655522
+      },
+      {
+        "node": 5,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3879687500016225,
+        "util_service_percent": 69.8569215536357,
+        "util_total_percent": 71.24489030363732,
+        "queue_L": 0.09106822256256542,
+        "queue_T": 2.509787845454516
+      },
+      {
+        "node": 6,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.2768750000015494,
+        "util_service_percent": 69.28014723956673,
+        "util_total_percent": 70.55702223956828,
+        "queue_L": 0.058291049372702596,
+        "queue_T": 0.869767701881757
+      },
+      {
+        "node": 7,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.369687500001593,
+        "util_service_percent": 85.05381618245572,
+        "util_total_percent": 86.42350368245732,
+        "queue_L": 0.07183354227926593,
+        "queue_T": 1.4324406603282807
+      }
+    ],
+    "mean_latency_ms": 78.43231182787044
+  },
+  {
+    "seed": 28002,
+    "path": "CPU",
+    "tape_sha256": "0f2c926e263d731186b6e15190fd67cd99a3fd2e9046bbf5c8ddccafccab34d4",
+    "util_front_percent": 29.91897723354297,
+    "util_delivery_percent": 6.062963389165054,
+    "util_service_percent": 63.85441118528939,
+    "util_total_percent": 99.83635180799742,
+    "queue_L": 25.991950037784243,
+    "queue_T": 122.75289113185966,
+    "completed_L": 3637,
+    "service_wait_L_ms": 58.78405000361821,
+    "completed_T": 4128,
+    "service_wait_T_ms": 328.51499042639165,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 26.58511724795205,
+        "util_delivery_percent": 5.081249999998652,
+        "util_service_percent": 68.3336327520493,
+        "util_total_percent": 100.0,
+        "queue_L": 98.21573136654776,
+        "queue_T": 233.5239335868789
+      },
+      {
+        "node": 1,
+        "util_front_percent": 38.20000000000101,
+        "util_delivery_percent": 6.02499999999814,
+        "util_service_percent": 55.77500000000085,
+        "util_total_percent": 100.0,
+        "queue_L": 44.61264050376306,
+        "queue_T": 226.2293679255095
+      },
+      {
+        "node": 2,
+        "util_front_percent": 37.89999999999928,
+        "util_delivery_percent": 6.793749999999671,
+        "util_service_percent": 55.30625000000106,
+        "util_total_percent": 100.0,
+        "queue_L": 39.66663888908056,
+        "queue_T": 155.0792208956161
+      },
+      {
+        "node": 3,
+        "util_front_percent": 38.94670685702434,
+        "util_delivery_percent": 6.193749999998341,
+        "util_service_percent": 54.85954314297733,
+        "util_total_percent": 100.0,
+        "queue_L": 23.18236299021102,
+        "queue_T": 126.61038974188247
+      },
+      {
+        "node": 4,
+        "util_front_percent": 23.5749999999994,
+        "util_delivery_percent": 5.8819854383562875,
+        "util_service_percent": 70.44730999761605,
+        "util_total_percent": 99.90429543597173,
+        "queue_L": 0.8948884586864307,
+        "queue_T": 35.99230337804869
+      },
+      {
+        "node": 5,
+        "util_front_percent": 24.224999999999262,
+        "util_delivery_percent": 6.056249999998573,
+        "util_service_percent": 68.50526902800979,
+        "util_total_percent": 98.78651902800762,
+        "queue_L": 0.6747381438085918,
+        "queue_T": 19.875515461323182
+      },
+      {
+        "node": 6,
+        "util_front_percent": 24.499999999999215,
+        "util_delivery_percent": 6.127971674972215,
+        "util_service_percent": 69.37202832502857,
+        "util_total_percent": 100.0,
+        "queue_L": 0.3893220412359164,
+        "queue_T": 58.73371673340351
+      },
+      {
+        "node": 7,
+        "util_front_percent": 25.419993763369217,
+        "util_delivery_percent": 6.343749999998551,
+        "util_service_percent": 68.23625623663223,
+        "util_total_percent": 100.0,
+        "queue_L": 0.29927790894061407,
+        "queue_T": 125.97868133221485
+      }
+    ],
+    "mean_latency_ms": 204.71246010404852
+  },
+  {
+    "seed": 28002,
+    "path": "DPU",
+    "tape_sha256": "0f2c926e263d731186b6e15190fd67cd99a3fd2e9046bbf5c8ddccafccab34d4",
+    "util_front_percent": 0.0,
+    "util_delivery_percent": 1.618769531251794,
+    "util_service_percent": 84.31867178930047,
+    "util_total_percent": 85.93744132055227,
+    "queue_L": 3.6109914496200317,
+    "queue_T": 61.28340268521195,
+    "completed_L": 4245,
+    "service_wait_L_ms": 6.884945850217147,
+    "completed_T": 4963,
+    "service_wait_T_ms": 134.8042584015246,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4231250000013862,
+        "util_service_percent": 96.94499511581458,
+        "util_total_percent": 98.36812011581597,
+        "queue_L": 18.759490875809355,
+        "queue_T": 149.2908975567176
+      },
+      {
+        "node": 1,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.965937500001815,
+        "util_service_percent": 97.381982018931,
+        "util_total_percent": 99.34791951893281,
+        "queue_L": 8.774511292271105,
+        "queue_T": 153.64092125872799
+      },
+      {
+        "node": 2,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0531250000026358,
+        "util_service_percent": 89.96980966135342,
+        "util_total_percent": 92.02293466135608,
+        "queue_L": 0.6214803902579554,
+        "queue_T": 124.26730318586378
+      },
+      {
+        "node": 3,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0081250000025497,
+        "util_service_percent": 90.5724732621867,
+        "util_total_percent": 92.58059826218926,
+        "queue_L": 0.27826841023248783,
+        "queue_T": 58.68671932916904
+      },
+      {
+        "node": 4,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3260937500014158,
+        "util_service_percent": 69.22737300720686,
+        "util_total_percent": 70.55346675720827,
+        "queue_L": 0.1634799987278081,
+        "queue_T": 0.6281554288874264
+      },
+      {
+        "node": 5,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.362656250001506,
+        "util_service_percent": 68.77723578227997,
+        "util_total_percent": 70.13989203228148,
+        "queue_L": 0.11074095705513516,
+        "queue_T": 0.6704507563577267
+      },
+      {
+        "node": 6,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.380937500001438,
+        "util_service_percent": 73.39624111314032,
+        "util_total_percent": 74.77717861314176,
+        "queue_L": 0.09249789547376239,
+        "queue_T": 0.4814848097918052
+      },
+      {
+        "node": 7,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4301562500016063,
+        "util_service_percent": 88.27926435349086,
+        "util_total_percent": 89.70942060349248,
+        "queue_L": 0.08746177713264483,
+        "queue_T": 2.601289156180215
+      }
+    ],
+    "mean_latency_ms": 77.40503097223481
+  },
+  {
+    "seed": 28003,
+    "path": "CPU",
+    "tape_sha256": "917b051f42aa5dc3c7c4b91396221d68c2b9d2aaad63a7618fb6b38ad2589616",
+    "util_front_percent": 29.51008726465625,
+    "util_delivery_percent": 6.122455043026079,
+    "util_service_percent": 64.2498200304459,
+    "util_total_percent": 99.88236233812822,
+    "queue_L": 28.968596846452456,
+    "queue_T": 116.47636035458328,
+    "completed_L": 3668,
+    "service_wait_L_ms": 67.50487718332926,
+    "completed_T": 4163,
+    "service_wait_T_ms": 307.08029721545347,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 26.299999999999272,
+        "util_delivery_percent": 5.156249999998774,
+        "util_service_percent": 68.54375000000195,
+        "util_total_percent": 100.0,
+        "queue_L": 106.17427046906793,
+        "queue_T": 230.9459666929995
+      },
+      {
+        "node": 1,
+        "util_front_percent": 39.55719646703391,
+        "util_delivery_percent": 6.13124999999811,
+        "util_service_percent": 54.31155353296798,
+        "util_total_percent": 100.0,
+        "queue_L": 42.657398996134866,
+        "queue_T": 235.08869780775552
+      },
+      {
+        "node": 2,
+        "util_front_percent": 38.749999999999275,
+        "util_delivery_percent": 7.149999999999648,
+        "util_service_percent": 54.10000000000108,
+        "util_total_percent": 100.0,
+        "queue_L": 63.90784247744149,
+        "queue_T": 136.31392102340402
+      },
+      {
+        "node": 3,
+        "util_front_percent": 38.73695653390785,
+        "util_delivery_percent": 6.437499999998382,
+        "util_service_percent": 54.82554346609377,
+        "util_total_percent": 100.0,
+        "queue_L": 17.20608629845627,
+        "queue_T": 142.41831905010423
+      },
+      {
+        "node": 4,
+        "util_front_percent": 23.17499999999941,
+        "util_delivery_percent": 6.487499999998567,
+        "util_service_percent": 69.59806617476362,
+        "util_total_percent": 99.26056617476159,
+        "queue_L": 0.6509106477112164,
+        "queue_T": 41.2792044578027
+      },
+      {
+        "node": 5,
+        "util_front_percent": 24.289203705746623,
+        "util_delivery_percent": 6.073390344217655,
+        "util_service_percent": 69.63740595003573,
+        "util_total_percent": 100.0,
+        "queue_L": 0.5650901858530437,
+        "queue_T": 56.568982243093195
+      },
+      {
+        "node": 6,
+        "util_front_percent": 23.397341410564394,
+        "util_delivery_percent": 5.849999999998734,
+        "util_service_percent": 70.55099111970108,
+        "util_total_percent": 99.7983325302642,
+        "queue_L": 0.33358158329760174,
+        "queue_T": 25.963278689152247
+      },
+      {
+        "node": 7,
+        "util_front_percent": 21.874999999999268,
+        "util_delivery_percent": 5.693749999998761,
+        "util_service_percent": 72.43125000000197,
+        "util_total_percent": 100.0,
+        "queue_L": 0.25359411365723666,
+        "queue_T": 63.232512872354846
+      }
+    ],
+    "mean_latency_ms": 197.36922636570554
+  },
+  {
+    "seed": 28003,
+    "path": "DPU",
+    "tape_sha256": "917b051f42aa5dc3c7c4b91396221d68c2b9d2aaad63a7618fb6b38ad2589616",
+    "util_front_percent": 0.0,
+    "util_delivery_percent": 1.6316015625018532,
+    "util_service_percent": 84.16688008264374,
+    "util_total_percent": 85.7984816451456,
+    "queue_L": 3.2898479307997555,
+    "queue_T": 61.82719966347473,
+    "completed_L": 4258,
+    "service_wait_L_ms": 6.531359512119897,
+    "completed_T": 5020,
+    "service_wait_T_ms": 133.1510350967579,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4175000000013593,
+        "util_service_percent": 96.76538869562287,
+        "util_total_percent": 98.18288869562423,
+        "queue_L": 18.831139014349688,
+        "queue_T": 151.19467291658674
+      },
+      {
+        "node": 1,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.054531250001963,
+        "util_service_percent": 96.1140767327629,
+        "util_total_percent": 98.16860798276487,
+        "queue_L": 6.092568363712048,
+        "queue_T": 178.10224754220798
+      },
+      {
+        "node": 2,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0671875000026985,
+        "util_service_percent": 88.7926337083293,
+        "util_total_percent": 90.85982120833201,
+        "queue_L": 0.6508383745495395,
+        "queue_T": 112.9241798309038
+      },
+      {
+        "node": 3,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.091093750002644,
+        "util_service_percent": 91.26254853537816,
+        "util_total_percent": 93.3536422853808,
+        "queue_L": 0.40344923800595067,
+        "queue_T": 45.97580858515534
+      },
+      {
+        "node": 4,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4610937500017362,
+        "util_service_percent": 76.92067550712719,
+        "util_total_percent": 78.38176925712894,
+        "queue_L": 0.11410379536718822,
+        "queue_T": 3.312520030535879
+      },
+      {
+        "node": 5,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3668750000014995,
+        "util_service_percent": 71.91039499675418,
+        "util_total_percent": 73.27726999675568,
+        "queue_L": 0.09980742843058006,
+        "queue_T": 0.7037797237078409
+      },
+      {
+        "node": 6,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3162500000014754,
+        "util_service_percent": 73.1648219699833,
+        "util_total_percent": 74.48107196998475,
+        "queue_L": 0.06078241509358504,
+        "queue_T": 1.2295626392923873
+      },
+      {
+        "node": 7,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.2782812500014495,
+        "util_service_percent": 78.4045005151921,
+        "util_total_percent": 79.68278176519354,
+        "queue_L": 0.06609481688946439,
+        "queue_T": 1.1748260394078494
+      }
+    ],
+    "mean_latency_ms": 76.61218598166731
+  },
+  {
+    "seed": 28004,
+    "path": "CPU",
+    "tape_sha256": "910b0b3f32638bb24f71d8ce54ac989a267a7940b4fa74408edd210afcf633c6",
+    "util_front_percent": 28.862650187495543,
+    "util_delivery_percent": 6.107191960237024,
+    "util_service_percent": 63.96180311880355,
+    "util_total_percent": 98.93164526653612,
+    "queue_L": 29.487951182417266,
+    "queue_T": 104.18961433316976,
+    "completed_L": 3548,
+    "service_wait_L_ms": 67.11718853486968,
+    "completed_T": 4259,
+    "service_wait_T_ms": 276.3281259158891,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 25.949999999999363,
+        "util_delivery_percent": 4.998433281935979,
+        "util_service_percent": 69.05156671806466,
+        "util_total_percent": 100.0,
+        "queue_L": 109.280798860144,
+        "queue_T": 221.70952610487637
+      },
+      {
+        "node": 1,
+        "util_front_percent": 36.97500000000075,
+        "util_delivery_percent": 6.927477147511118,
+        "util_service_percent": 55.95051468623849,
+        "util_total_percent": 99.85299183375035,
+        "queue_L": 75.8306001272903,
+        "queue_T": 201.9882911421045
+      },
+      {
+        "node": 2,
+        "util_front_percent": 36.299999999998946,
+        "util_delivery_percent": 6.531249999999669,
+        "util_service_percent": 57.16875000000139,
+        "util_total_percent": 100.0,
+        "queue_L": 29.196269342070202,
+        "queue_T": 172.88990598670256
+      },
+      {
+        "node": 3,
+        "util_front_percent": 38.166274674740436,
+        "util_delivery_percent": 6.387499999998023,
+        "util_service_percent": 55.44622532526154,
+        "util_total_percent": 100.0,
+        "queue_L": 19.99270060732749,
+        "queue_T": 113.59936724647412
+      },
+      {
+        "node": 4,
+        "util_front_percent": 23.599999999999362,
+        "util_delivery_percent": 6.262875252455911,
+        "util_service_percent": 68.4371424691351,
+        "util_total_percent": 98.30001772159036,
+        "queue_L": 0.7185183897396725,
+        "queue_T": 30.354937241111237
+      },
+      {
+        "node": 5,
+        "util_front_percent": 22.734926825227078,
+        "util_delivery_percent": 5.9562499999984375,
+        "util_service_percent": 64.6089757517227,
+        "util_total_percent": 93.30015257694821,
+        "queue_L": 0.37541569490873006,
+        "queue_T": 7.995068629209996
+      },
+      {
+        "node": 6,
+        "util_front_percent": 23.949999999999264,
+        "util_delivery_percent": 5.987499999998591,
+        "util_service_percent": 70.06250000000215,
+        "util_total_percent": 100.0,
+        "queue_L": 0.2637251154991746,
+        "queue_T": 37.00544603471194
+      },
+      {
+        "node": 7,
+        "util_front_percent": 23.224999999999145,
+        "util_delivery_percent": 5.806249999998467,
+        "util_service_percent": 70.96875000000239,
+        "util_total_percent": 100.0,
+        "queue_L": 0.24558132235856306,
+        "queue_T": 47.97437228016736
+      }
+    ],
+    "mean_latency_ms": 183.81008801065235
+  },
+  {
+    "seed": 28004,
+    "path": "DPU",
+    "tape_sha256": "910b0b3f32638bb24f71d8ce54ac989a267a7940b4fa74408edd210afcf633c6",
+    "util_front_percent": 0.0,
+    "util_delivery_percent": 1.5983789062518,
+    "util_service_percent": 82.31968506957939,
+    "util_total_percent": 83.91806397583119,
+    "queue_L": 4.619324921918519,
+    "queue_T": 59.17706584924281,
+    "completed_L": 4092,
+    "service_wait_L_ms": 9.09215193011663,
+    "completed_T": 5001,
+    "service_wait_T_ms": 131.75769533900475,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4329687500012422,
+        "util_service_percent": 95.5840249042424,
+        "util_total_percent": 97.01699365424363,
+        "queue_L": 28.60994047958004,
+        "queue_T": 142.30896193032999
+      },
+      {
+        "node": 1,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.9743750000019045,
+        "util_service_percent": 95.236497137589,
+        "util_total_percent": 97.21087213759091,
+        "queue_L": 7.2460274188224405,
+        "queue_T": 150.71012448217675
+      },
+      {
+        "node": 2,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.9771875000024905,
+        "util_service_percent": 87.57459893777997,
+        "util_total_percent": 89.55178643778245,
+        "queue_L": 0.5459930083358175,
+        "queue_T": 119.57098327095439
+      },
+      {
+        "node": 3,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0151562500026365,
+        "util_service_percent": 87.34647940531075,
+        "util_total_percent": 89.36163565531338,
+        "queue_L": 0.26947370236272195,
+        "queue_T": 51.65191539299899
+      },
+      {
+        "node": 4,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4090625000016166,
+        "util_service_percent": 74.22848295978744,
+        "util_total_percent": 75.63754545978905,
+        "queue_L": 0.09940809977019556,
+        "queue_T": 5.492200701110565
+      },
+      {
+        "node": 5,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.326093750001509,
+        "util_service_percent": 67.15759448807191,
+        "util_total_percent": 68.48368823807341,
+        "queue_L": 0.059594702461899594,
+        "queue_T": 1.498530345071314
+      },
+      {
+        "node": 6,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3471875000015343,
+        "util_service_percent": 73.31562643781245,
+        "util_total_percent": 74.66281393781398,
+        "queue_L": 0.07426161674991572,
+        "queue_T": 0.573428951344628
+      },
+      {
+        "node": 7,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.305000000001466,
+        "util_service_percent": 78.11417628604121,
+        "util_total_percent": 79.41917628604267,
+        "queue_L": 0.04990034726512031,
+        "queue_T": 1.6103817199558457
+      }
+    ],
+    "mean_latency_ms": 78.11607938017403
+  },
+  {
+    "seed": 28005,
+    "path": "CPU",
+    "tape_sha256": "bb9749ca7aaec527ff569489b795b6af7e1eb12483b7c245441045bc0a9b1eab",
+    "util_front_percent": 29.194013866752158,
+    "util_delivery_percent": 6.099218749998622,
+    "util_service_percent": 64.70676738324921,
+    "util_total_percent": 100.0,
+    "queue_L": 18.78303879047677,
+    "queue_T": 117.17836707203558,
+    "completed_L": 3715,
+    "service_wait_L_ms": 47.06325145706663,
+    "completed_T": 4090,
+    "service_wait_T_ms": 304.68941196751996,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 24.687485539628074,
+        "util_delivery_percent": 5.056249999998981,
+        "util_service_percent": 70.25626446037295,
+        "util_total_percent": 100.0,
+        "queue_L": 43.56765930169443,
+        "queue_T": 234.51524302204635
+      },
+      {
+        "node": 1,
+        "util_front_percent": 39.55000000000068,
+        "util_delivery_percent": 6.549999999998133,
+        "util_service_percent": 53.90000000000119,
+        "util_total_percent": 100.0,
+        "queue_L": 43.99185736407496,
+        "queue_T": 229.197074995103
+      },
+      {
+        "node": 2,
+        "util_front_percent": 38.56622775244857,
+        "util_delivery_percent": 6.306249999999514,
+        "util_service_percent": 55.127522247551916,
+        "util_total_percent": 100.0,
+        "queue_L": 36.24961619648813,
+        "queue_T": 187.25649015891503
+      },
+      {
+        "node": 3,
+        "util_front_percent": 36.79839764194287,
+        "util_delivery_percent": 6.7562499999980785,
+        "util_service_percent": 56.44535235805906,
+        "util_total_percent": 100.0,
+        "queue_L": 24.191743728961814,
+        "queue_T": 106.77007429099538
+      },
+      {
+        "node": 4,
+        "util_front_percent": 23.149999999999352,
+        "util_delivery_percent": 6.281249999998697,
+        "util_service_percent": 70.56875000000196,
+        "util_total_percent": 100.0,
+        "queue_L": 1.0716019699102015,
+        "queue_T": 52.36708831756836
+      },
+      {
+        "node": 5,
+        "util_front_percent": 24.149999999999242,
+        "util_delivery_percent": 6.181249999998424,
+        "util_service_percent": 69.66875000000233,
+        "util_total_percent": 100.0,
+        "queue_L": 0.605735321221489,
+        "queue_T": 35.22269955980298
+      },
+      {
+        "node": 6,
+        "util_front_percent": 24.12499999999924,
+        "util_delivery_percent": 6.031249999998547,
+        "util_service_percent": 69.84375000000222,
+        "util_total_percent": 100.0,
+        "queue_L": 0.37871203635195316,
+        "queue_T": 30.819958144613462
+      },
+      {
+        "node": 7,
+        "util_front_percent": 22.524999999999245,
+        "util_delivery_percent": 5.631249999998604,
+        "util_service_percent": 71.84375000000215,
+        "util_total_percent": 100.0,
+        "queue_L": 0.20738440511119177,
+        "queue_T": 61.27830808724012
+      }
+    ],
+    "mean_latency_ms": 184.69018358008174
+  },
+  {
+    "seed": 28005,
+    "path": "DPU",
+    "tape_sha256": "bb9749ca7aaec527ff569489b795b6af7e1eb12483b7c245441045bc0a9b1eab",
+    "util_front_percent": 0.0,
+    "util_delivery_percent": 1.605410156251832,
+    "util_service_percent": 81.48089409163265,
+    "util_total_percent": 83.08630424788447,
+    "queue_L": 1.706314165076948,
+    "queue_T": 55.82425599422459,
+    "completed_L": 4270,
+    "service_wait_L_ms": 3.6242478378284653,
+    "completed_T": 4862,
+    "service_wait_T_ms": 122.53262547726253,
+    "per_node": [
+      {
+        "node": 0,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.2712500000014382,
+        "util_service_percent": 87.17116325219052,
+        "util_total_percent": 88.44241325219195,
+        "queue_L": 7.316773397970392,
+        "queue_T": 107.43610977067294
+      },
+      {
+        "node": 1,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0390625000016493,
+        "util_service_percent": 97.00168243603271,
+        "util_total_percent": 99.04074493603436,
+        "queue_L": 4.666420470696357,
+        "queue_T": 177.05105932875105
+      },
+      {
+        "node": 2,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0657812500026784,
+        "util_service_percent": 91.8911274392813,
+        "util_total_percent": 93.956908689284,
+        "queue_L": 0.9712881982637589,
+        "queue_T": 108.2431615075628
+      },
+      {
+        "node": 3,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 2.0404687500026952,
+        "util_service_percent": 83.06768572344744,
+        "util_total_percent": 85.10815447345013,
+        "queue_L": 0.2896849335358467,
+        "queue_T": 49.721436184190615
+      },
+      {
+        "node": 4,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.4104687500016455,
+        "util_service_percent": 73.92574451557599,
+        "util_total_percent": 75.33621326557763,
+        "queue_L": 0.17393485394767585,
+        "queue_T": 2.0065937246285266
+      },
+      {
+        "node": 5,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3907812500014893,
+        "util_service_percent": 70.13230172673505,
+        "util_total_percent": 71.52308297673652,
+        "queue_L": 0.10846547921877625,
+        "queue_T": 0.6360864629705728
+      },
+      {
+        "node": 6,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.3584375000016502,
+        "util_service_percent": 73.1212690045957,
+        "util_total_percent": 74.47970650459736,
+        "queue_L": 0.05840950492533228,
+        "queue_T": 0.8777290915651079
+      },
+      {
+        "node": 7,
+        "util_front_percent": 0.0,
+        "util_delivery_percent": 1.2670312500014091,
+        "util_service_percent": 75.53617863520245,
+        "util_total_percent": 76.80320988520384,
+        "queue_L": 0.06553648205744497,
+        "queue_T": 0.6218718834551011
+      }
+    ],
+    "mean_latency_ms": 68.44891500365686
+  }
+]

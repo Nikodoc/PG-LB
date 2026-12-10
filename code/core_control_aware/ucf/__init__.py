@@ -1,0 +1,1 @@
+"""Trained UCF-MAS simulator."""

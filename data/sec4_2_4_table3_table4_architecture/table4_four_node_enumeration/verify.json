@@ -1,0 +1,30 @@
+{
+  "full_gate": {
+    "size": 1,
+    "chosen": 0,
+    "pred_best": 0,
+    "replay_best": 0,
+    "central_best": 16,
+    "ep": 0.8721738933440024,
+    "staleness": 0.17819365351297867,
+    "eps_direct": 1.050367546856981,
+    "eta": 0.0,
+    "delta": 0.07072239466700037,
+    "gap": 0.07072239466700037,
+    "bound": 2.1714574883809625
+  },
+  "ring_only_diagnostic": {
+    "size": 16,
+    "chosen": 2,
+    "pred_best": 2,
+    "replay_best": 11,
+    "central_best": 16,
+    "ep": 0.8852950358031726,
+    "staleness": 0.3292072384502456,
+    "eps_direct": 1.1424335131327865,
+    "eta": 0.0,
+    "delta": 0.0005079423028977459,
+    "gap": 0.05463580670453716,
+    "bound": 2.429512490809734
+  }
+}

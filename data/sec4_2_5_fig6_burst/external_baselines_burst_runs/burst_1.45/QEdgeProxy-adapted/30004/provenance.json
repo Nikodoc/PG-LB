@@ -1,0 +1,7 @@
+{
+  "group": "external_baselines",
+  "case": "burst_1.45",
+  "policy": "QEdgeProxy-adapted",
+  "seed": 30004,
+  "tape_sha256": "b324c1585c0a8141b2da4c8716c879eed836ee35f180396bd8da510efb7554fe"
+}

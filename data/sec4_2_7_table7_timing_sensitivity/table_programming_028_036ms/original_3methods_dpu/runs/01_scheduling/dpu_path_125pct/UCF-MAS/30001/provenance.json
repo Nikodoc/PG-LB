@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "dpu_path_125pct",
+  "policy": "UCF-MAS",
+  "seed": 30001,
+  "tape_sha256": "e57ca0ca105a5f41bdad47c4d4b5de1a3817790311a2f35b32a02e0f0b006057"
+}

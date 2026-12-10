@@ -1,0 +1,7 @@
+{
+  "group": "external_baselines",
+  "case": "load_66",
+  "policy": "QEdgeProxy-adapted",
+  "seed": 30000,
+  "tape_sha256": "68e92e1540036a5117062eddb2d87eb5f561eefcf0880ffb4cf169520bcc0fdc"
+}

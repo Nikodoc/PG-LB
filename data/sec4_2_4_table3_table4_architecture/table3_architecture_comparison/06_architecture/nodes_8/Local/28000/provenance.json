@@ -1,0 +1,13 @@
+{
+  "group": "06_architecture",
+  "case": "nodes_8",
+  "policy": "Local",
+  "seed": 28000,
+  "tape_sha256": "f68a91379da4e33863dc2f72d0f22d202cf16ba49933938f982e1ae2e99a401b",
+  "architecture_controls": {
+    "central_collection_and_dissemination_ms": 0.4,
+    "distributed_plan_exchange_ms": 0.2,
+    "comparison_ms": 0.025,
+    "activation_budget_ms": 1.0
+  }
+}

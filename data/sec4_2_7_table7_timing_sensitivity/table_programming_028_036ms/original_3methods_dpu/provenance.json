@@ -1,0 +1,31 @@
+{
+  "base": "Fig. 4 load_88, DPU strategies",
+  "scenarios": {
+    "reference": {},
+    "dpu_path_75pct": {
+      "dpu_front": 0.01125,
+      "dpu_delivery": 0.0135
+    },
+    "dpu_path_125pct": {
+      "dpu_front": 0.01875,
+      "dpu_delivery": 0.0225
+    },
+    "program_028ms": {
+      "table_entry_program_ms": 0.28
+    },
+    "program_036ms": {
+      "table_entry_program_ms": 0.36
+    }
+  },
+  "seeds": [
+    30000,
+    30001,
+    30002,
+    30003,
+    30004,
+    30005
+  ],
+  "original_fig4_reference_rows": 18,
+  "new_runs": 72,
+  "params_and_exogenous_trace_verified_per_run": true
+}

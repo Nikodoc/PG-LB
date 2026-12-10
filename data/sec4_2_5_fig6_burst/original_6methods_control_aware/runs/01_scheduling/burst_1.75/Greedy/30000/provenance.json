@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "burst_1.75",
+  "policy": "Greedy",
+  "seed": 30000,
+  "tape_sha256": "ea255387708ae2ff82add0a619765ccc1cf52a2e17610e83baab4beca622cc3a"
+}

@@ -1,0 +1,7 @@
+{
+  "group": "external_baselines",
+  "case": "load_88",
+  "policy": "Morpheus-adapted",
+  "seed": 30004,
+  "tape_sha256": "3b55627d9a0527738250857e5e807e6d594d2a2f23e7098de2dbb9cfc5b8b30a"
+}

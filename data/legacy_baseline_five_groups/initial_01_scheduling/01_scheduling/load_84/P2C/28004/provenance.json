@@ -1,0 +1,7 @@
+{
+  "group": "01_scheduling",
+  "case": "load_84",
+  "policy": "P2C",
+  "seed": 28004,
+  "tape_sha256": "f35a8baa83bdfcdf3dbfc727943196f835723ccf78db6e21456516f86f7cb72c"
+}

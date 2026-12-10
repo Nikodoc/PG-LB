@@ -1,0 +1,21 @@
+test_atomic_invalid_table (test_mechanisms.Mechanisms) ... ok
+test_credit_exclusive (test_mechanisms.Mechanisms) ... ok
+test_deadlines_resolved (test_mechanisms.Mechanisms) ... ok
+test_invalid_age (test_mechanisms.Mechanisms) ... ok
+test_numpy_gru_matches (test_mechanisms.Mechanisms) ... ok
+test_other_seed_differs (test_mechanisms.Mechanisms) ... ok
+test_pair_does_not_mutate (test_mechanisms.Mechanisms) ... ok
+test_prediction_has_no_future_tape (test_mechanisms.Mechanisms) ... ok
+test_prediction_same_action_zero (test_mechanisms.Mechanisms) ... ok
+test_quantile_insufficient (test_mechanisms.Mechanisms) ... ok
+test_quantile_order (test_mechanisms.Mechanisms) ... ok
+test_safe_no_multihop (test_mechanisms.Mechanisms) ... ok
+test_same_action_pair_zero (test_mechanisms.Mechanisms) ... ok
+test_tape_reproducible (test_mechanisms.Mechanisms) ... ok
+test_variance_not_standard_error (test_mechanisms.Mechanisms) ... ok
+test_zero_path_equal (test_mechanisms.Mechanisms) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.328s
+
+OK

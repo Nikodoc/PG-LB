@@ -1,0 +1,7 @@
+{
+  "group": "04_burst",
+  "case": "burst_1.60",
+  "policy": "Local",
+  "seed": 28003,
+  "tape_sha256": "9da99f639fa5967050957f07d437e811680e57514a3da97f10b7af8b1bd90cc1"
+}
